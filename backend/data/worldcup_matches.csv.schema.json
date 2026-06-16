@@ -1,0 +1,52 @@
+{
+  "fields": [
+    {
+      "name": "match_id",
+      "type": "integer",
+      "format": "default"
+    },
+    {
+      "name": "date",
+      "type": "date",
+      "format": "default"
+    },
+    {
+      "name": "league",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "season",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "home_team",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "away_team",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "home_goals",
+      "type": "integer",
+      "format": "default"
+    },
+    {
+      "name": "away_goals",
+      "type": "integer",
+      "format": "default"
+    },
+    {
+      "name": "result",
+      "type": "string",
+      "format": "default"
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

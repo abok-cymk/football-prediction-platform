@@ -1,0 +1,1109 @@
+match_id,date,league,season,home_team,away_team,home_goals,away_goals,result
+1,2014-06-26,World Cup,2014--brazil,Brazil,Croatia,3,1,H
+2,2014-06-26,World Cup,2014--brazil,Mexico,Cameroon,1,0,H
+3,2014-06-26,World Cup,2014--brazil,Brazil,Mexico,0,0,D
+4,2014-06-26,World Cup,2014--brazil,Cameroon,Croatia,0,4,A
+5,2014-06-26,World Cup,2014--brazil,Cameroon,Brazil,1,4,A
+6,2014-06-26,World Cup,2014--brazil,Croatia,Mexico,1,3,A
+7,2014-06-26,World Cup,2014--brazil,Spain,Netherlands,1,5,A
+8,2014-06-26,World Cup,2014--brazil,Chile,Australia,3,1,H
+9,2014-06-26,World Cup,2014--brazil,Australia,Netherlands,2,3,A
+10,2014-06-26,World Cup,2014--brazil,Spain,Chile,0,2,A
+11,2014-06-26,World Cup,2014--brazil,Australia,Spain,0,3,A
+12,2014-06-26,World Cup,2014--brazil,Netherlands,Chile,2,0,H
+13,2014-06-26,World Cup,2014--brazil,Colombia,Greece,3,0,H
+14,2014-06-26,World Cup,2014--brazil,Côte d'Ivoire,Japan,2,1,H
+15,2014-06-26,World Cup,2014--brazil,Colombia,Côte d'Ivoire,2,1,H
+16,2014-06-26,World Cup,2014--brazil,Japan,Greece,0,0,D
+17,2014-06-26,World Cup,2014--brazil,Japan,Colombia,1,4,A
+18,2014-06-26,World Cup,2014--brazil,Greece,Côte d'Ivoire,2,1,H
+19,2014-06-26,World Cup,2014--brazil,Uruguay,,1,3,A
+20,2014-06-26,World Cup,2014--brazil,England,,1,2,A
+21,2014-06-26,World Cup,2014--brazil,Uruguay,,2,1,H
+22,2014-06-26,World Cup,2014--brazil,Italy,,0,1,A
+23,2014-06-26,World Cup,2014--brazil,Italy,,0,1,A
+24,2014-06-26,World Cup,2014--brazil,Costa Rica,,0,0,D
+25,2014-06-26,World Cup,2014--brazil,Switzerland,,2,1,H
+26,2014-06-26,World Cup,2014--brazil,France,,3,0,H
+27,2014-06-26,World Cup,2014--brazil,Switzerland,,2,5,A
+28,2014-06-26,World Cup,2014--brazil,Honduras,,1,2,A
+29,2014-06-26,World Cup,2014--brazil,Honduras,,0,3,A
+30,2014-06-26,World Cup,2014--brazil,Ecuador,,0,0,D
+31,2014-06-26,World Cup,2014--brazil,Argentina,,2,1,H
+32,2014-06-26,World Cup,2014--brazil,Iran,,0,0,D
+33,2014-06-26,World Cup,2014--brazil,Argentina,,1,0,H
+34,2014-06-26,World Cup,2014--brazil,Nigeria,,1,0,H
+35,2014-06-26,World Cup,2014--brazil,Nigeria,,2,3,A
+36,2014-06-26,World Cup,2014--brazil,Bosnia-Herzegovina,,3,1,H
+37,2014-06-26,World Cup,2014--brazil,Germany,,4,0,H
+38,2014-06-26,World Cup,2014--brazil,Ghana,,1,2,A
+39,2014-06-26,World Cup,2014--brazil,Germany,,2,2,D
+40,2014-06-26,World Cup,2014--brazil,USA,,2,2,D
+41,2014-06-26,World Cup,2014--brazil,USA,,0,1,A
+42,2014-06-26,World Cup,2014--brazil,Portugal,,2,1,H
+43,2014-06-26,World Cup,2014--brazil,Belgium,,2,1,H
+44,2014-06-26,World Cup,2014--brazil,Russia,,1,1,D
+45,2014-06-26,World Cup,2014--brazil,Belgium,,1,0,H
+46,2014-06-26,World Cup,2014--brazil,South Korea,,2,4,A
+47,2014-06-26,World Cup,2014--brazil,South Korea,,0,1,A
+48,2014-06-26,World Cup,2014--brazil,Algeria,,1,1,D
+49,2014-07-13,World Cup,2014--brazil,Brazil,,1,1,H
+50,2014-07-13,World Cup,2014--brazil,Colombia,,2,0,H
+51,2014-07-13,World Cup,2014--brazil,Netherlands,,2,1,H
+52,2014-07-13,World Cup,2014--brazil,Costa Rica,,1,1,H
+53,2014-07-13,World Cup,2014--brazil,France,,2,0,H
+54,2014-07-13,World Cup,2014--brazil,Germany,,2,1,H
+55,2014-07-13,World Cup,2014--brazil,Argentina,,1,0,H
+56,2014-07-13,World Cup,2014--brazil,Belgium,USA,2,1,H
+57,2014-07-13,World Cup,2014--brazil,France,,0,1,A
+58,2014-07-13,World Cup,2014--brazil,Brazil,,2,1,H
+59,2014-07-13,World Cup,2014--brazil,Argentina,,1,0,H
+60,2014-07-13,World Cup,2014--brazil,Netherlands,,0,0,H
+61,2014-07-13,World Cup,2014--brazil,Brazil,,1,7,A
+62,2014-07-13,World Cup,2014--brazil,Netherlands,,0,0,A
+63,2014-07-13,World Cup,2014--brazil,Brazil,,0,3,A
+64,2014-07-13,World Cup,2014--brazil,Germany,,1,0,H
+65,2018-06-28,World Cup,2018--russia,Russia,,5,0,H
+66,2018-06-28,World Cup,2018--russia,Egypt,,0,1,A
+67,2018-06-28,World Cup,2018--russia,Russia,,3,1,H
+68,2018-06-28,World Cup,2018--russia,Uruguay,,1,0,H
+69,2018-06-28,World Cup,2018--russia,Uruguay,,3,0,H
+70,2018-06-28,World Cup,2018--russia,Saudi Arabia,,2,1,H
+71,2018-06-28,World Cup,2018--russia,Morocco,,0,1,A
+72,2018-06-28,World Cup,2018--russia,Portugal,,3,3,D
+73,2018-06-28,World Cup,2018--russia,Portugal,Morocco,1,0,H
+74,2018-06-28,World Cup,2018--russia,Iran,,0,1,A
+75,2018-06-28,World Cup,2018--russia,Iran,Portugal,1,1,D
+76,2018-06-28,World Cup,2018--russia,Spain,Morocco,2,2,D
+77,2018-06-28,World Cup,2018--russia,France,Australia,2,1,H
+78,2018-06-28,World Cup,2018--russia,Peru,,0,1,A
+79,2018-06-28,World Cup,2018--russia,Denmark,Australia,1,1,D
+80,2018-06-28,World Cup,2018--russia,France,,1,0,H
+81,2018-06-28,World Cup,2018--russia,Denmark,,0,0,D
+82,2018-06-28,World Cup,2018--russia,Australia,,0,2,A
+83,2018-06-28,World Cup,2018--russia,Argentina,,1,1,D
+84,2018-06-28,World Cup,2018--russia,Croatia,,2,0,H
+85,2018-06-28,World Cup,2018--russia,Argentina,,0,3,A
+86,2018-06-28,World Cup,2018--russia,Nigeria,,2,0,H
+87,2018-06-28,World Cup,2018--russia,Nigeria,,1,2,A
+88,2018-06-28,World Cup,2018--russia,Iceland,,1,2,A
+89,2018-06-28,World Cup,2018--russia,Costa Rica,,0,1,A
+90,2018-06-28,World Cup,2018--russia,Brazil,,1,1,D
+91,2018-06-28,World Cup,2018--russia,Brazil,,2,0,H
+92,2018-06-28,World Cup,2018--russia,Serbia,,1,2,A
+93,2018-06-28,World Cup,2018--russia,Serbia,,0,2,A
+94,2018-06-28,World Cup,2018--russia,Switzerland,,2,2,D
+95,2018-06-28,World Cup,2018--russia,Germany,,0,1,A
+96,2018-06-28,World Cup,2018--russia,Sweden,Korea,1,0,H
+97,2018-06-28,World Cup,2018--russia,South Korea,,1,2,A
+98,2018-06-28,World Cup,2018--russia,Germany,,2,1,H
+99,2018-06-28,World Cup,2018--russia,South Korea,,2,0,H
+100,2018-06-28,World Cup,2018--russia,Mexico,,0,3,A
+101,2018-06-28,World Cup,2018--russia,Belgium,,3,0,H
+102,2018-06-28,World Cup,2018--russia,Tunisia,,1,2,A
+103,2018-06-28,World Cup,2018--russia,Belgium,,5,2,H
+104,2018-06-28,World Cup,2018--russia,England,,6,1,H
+105,2018-06-28,World Cup,2018--russia,England,,0,1,A
+106,2018-06-28,World Cup,2018--russia,Panama,,1,2,A
+107,2018-06-28,World Cup,2018--russia,Colombia,,1,2,A
+108,2018-06-28,World Cup,2018--russia,Poland,,1,2,A
+109,2018-06-28,World Cup,2018--russia,Japan,,2,2,D
+110,2018-06-28,World Cup,2018--russia,Poland,,0,3,A
+111,2018-06-28,World Cup,2018--russia,Japan,,0,1,A
+112,2018-06-28,World Cup,2018--russia,Senegal,,0,1,A
+113,2018-07-15,World Cup,2018--russia,France,,4,3,H
+114,2018-07-15,World Cup,2018--russia,Uruguay,,2,1,H
+115,2018-07-15,World Cup,2018--russia,Spain,,1,1,A
+116,2018-07-15,World Cup,2018--russia,Croatia,,1,1,H
+117,2018-07-15,World Cup,2018--russia,Brazil,,2,0,H
+118,2018-07-15,World Cup,2018--russia,Belgium,,3,2,H
+119,2018-07-15,World Cup,2018--russia,Sweden,,1,0,H
+120,2018-07-15,World Cup,2018--russia,Colombia,,1,1,A
+121,2018-07-15,World Cup,2018--russia,Uruguay,,0,2,A
+122,2018-07-15,World Cup,2018--russia,Brazil,,1,2,A
+123,2018-07-15,World Cup,2018--russia,Sweden,,0,2,A
+124,2018-07-15,World Cup,2018--russia,Russia,,2,2,A
+125,2018-07-15,World Cup,2018--russia,France,,1,0,H
+126,2018-07-15,World Cup,2018--russia,Croatia,,2,1,H
+127,2018-07-15,World Cup,2018--russia,Belgium,,2,0,H
+128,2018-07-15,World Cup,2018--russia,France,,4,2,H
+129,2026-06-27,World Cup,2026--usa,Mexico,,2,0,H
+130,2026-06-27,World Cup,2026--usa,South Korea,,2,1,H
+131,2026-06-27,World Cup,2026--usa,Canada,,1,1,D
+132,2026-06-27,World Cup,2026--usa,Qatar,,1,1,D
+133,2026-06-27,World Cup,2026--usa,Brazil,,1,1,D
+134,2026-06-27,World Cup,2026--usa,Haiti,,0,1,A
+135,2026-06-27,World Cup,2026--usa,USA,,4,1,H
+136,2026-06-27,World Cup,2026--usa,Australia,,2,0,H
+137,2026-06-27,World Cup,2026--usa,Germany,,7,1,H
+138,2026-06-27,World Cup,2026--usa,Ivory Coast,,1,0,H
+139,2026-06-27,World Cup,2026--usa,Netherlands,,2,2,D
+140,2026-06-27,World Cup,2026--usa,Sweden,Tunisia,5,1,H
+141,2026-06-27,World Cup,2026--usa,Belgium,,1,1,D
+142,2026-06-27,World Cup,2026--usa,Iran,Zealand,2,2,D
+143,2026-06-27,World Cup,2026--usa,Spain,,0,0,D
+144,2026-06-27,World Cup,2026--usa,Saudi Arabia,Uruguay,1,1,D
+145,,World Cup,more,France,,4,1,H
+146,,World Cup,more,Argentina,,1,0,H
+147,,World Cup,more,Chile,,3,0,H
+148,,World Cup,more,Chile,,1,0,H
+149,,World Cup,more,Argentina,,6,3,H
+150,,World Cup,more,Argentina,,3,1,H
+151,,World Cup,more,Yugoslavia,,2,1,H
+152,,World Cup,more,Yugoslavia,,4,0,H
+153,,World Cup,more,Brazil,,4,0,H
+154,,World Cup,more,Romania,,3,1,H
+155,,World Cup,more,Uruguay,,1,0,H
+156,,World Cup,more,Uruguay,,4,0,H
+157,,World Cup,more,USA,,3,0,H
+158,,World Cup,more,USA,,3,0,H
+159,,World Cup,more,Paraguay,,1,0,H
+160,,World Cup,more,Argentina,,6,1,H
+161,,World Cup,more,Uruguay,,6,1,H
+162,,World Cup,more,Uruguay,,4,2,H
+163,,World Cup,more,Czechoslovakia,,2,1,H
+164,,World Cup,more,Germany,,5,2,H
+165,,World Cup,more,Austria,,3,2,H
+166,,World Cup,more,Switzerland,,3,2,H
+167,,World Cup,more,Spain,,3,1,H
+168,,World Cup,more,Sweden,,3,2,H
+169,,World Cup,more,Italy,,7,1,H
+170,,World Cup,more,Hungary,,4,2,H
+171,,World Cup,more,Austria,,2,1,H
+172,,World Cup,more,Italy,,1,1,D
+173,,World Cup,more,Germany,,2,1,H
+174,,World Cup,more,Czechoslovakia,,3,2,H
+175,,World Cup,more,Italy,,1,0,H
+176,,World Cup,more,Italy,,1,0,H
+177,,World Cup,more,Czechoslovakia,,3,1,H
+178,,World Cup,more,Germany,,3,2,H
+179,,World Cup,more,Italy,,2,1,H
+180,,World Cup,more,Switzerland,,1,1,D
+181,,World Cup,more,Hungary,,6,0,H
+182,,World Cup,more,France,,3,1,H
+183,,World Cup,more,Italy,,2,1,H
+184,,World Cup,more,Cuba,,3,3,D
+185,,World Cup,more,Brazil,,6,5,H
+186,,World Cup,more,Czechoslovakia,,3,0,H
+187,,World Cup,more,Cuba,,2,1,H
+188,,World Cup,more,Switzerland,,4,2,H
+189,,World Cup,more,Hungary,,2,0,H
+190,,World Cup,more,Italy,,3,1,H
+191,,World Cup,more,Brazil,,1,1,D
+192,,World Cup,more,Sweden,,8,0,H
+193,,World Cup,more,Brazil,,2,1,H
+194,,World Cup,more,Italy,,2,1,H
+195,,World Cup,more,Hungary,,5,1,H
+196,,World Cup,more,Brazil,,4,2,H
+197,,World Cup,more,Italy,,4,2,H
+198,,World Cup,more,Brazil,,4,0,H
+199,,World Cup,more,Yugoslavia,,3,0,H
+200,,World Cup,more,Yugoslavia,,4,1,H
+201,,World Cup,more,Brazil,,2,2,D
+202,,World Cup,more,Brazil,,2,0,H
+203,,World Cup,more,Switzerland,,2,1,H
+204,,World Cup,more,England,,2,0,H
+205,,World Cup,more,Spain,,3,1,H
+206,,World Cup,more,USA,,1,0,H
+207,,World Cup,more,Spain,,2,0,H
+208,,World Cup,more,Spain,,1,0,H
+209,,World Cup,more,Chile,,5,2,H
+210,,World Cup,more,Sweden,,3,2,H
+211,,World Cup,more,Sweden,,2,2,D
+212,,World Cup,more,Italy,,2,0,H
+213,,World Cup,more,Uruguay,,8,0,H
+214,,World Cup,more,Brazil,,7,1,H
+215,,World Cup,more,Uruguay,,2,2,D
+216,,World Cup,more,Uruguay,,3,2,H
+217,,World Cup,more,Brazil,,6,1,H
+218,,World Cup,more,Uruguay,,2,1,H
+219,,World Cup,more,Sweden,,3,1,H
+220,,World Cup,more,Brazil,,5,0,H
+221,,World Cup,more,Yugoslavia,,1,0,H
+222,,World Cup,more,Brazil,,1,1,D
+223,,World Cup,more,France,,3,2,H
+224,,World Cup,more,Hungary,,9,0,H
+225,,World Cup,more,West Germany,,4,1,H
+226,,World Cup,more,Hungary,,8,3,H
+227,,World Cup,more,Turkey,,7,0,H
+228,,World Cup,more,West Germany,,7,2,H
+229,,World Cup,more,Austria,,1,0,H
+230,,World Cup,more,Uruguay,,2,0,H
+231,,World Cup,more,Uruguay,,7,0,H
+232,,World Cup,more,Austria,,5,0,H
+233,,World Cup,more,Switzerland,,2,1,H
+234,,World Cup,more,England,,4,4,D
+235,,World Cup,more,Italy,,4,1,H
+236,,World Cup,more,England,,2,0,H
+237,,World Cup,more,Switzerland,,4,1,H
+238,,World Cup,more,Austria,,7,5,H
+239,,World Cup,more,Uruguay,,4,2,H
+240,,World Cup,more,West Germany,,2,0,H
+241,,World Cup,more,Hungary,,4,2,H
+242,,World Cup,more,West Germany,,6,1,H
+243,,World Cup,more,Hungary,,4,2,H
+244,,World Cup,more,Austria,,3,1,H
+245,,World Cup,more,West Germany,,3,2,H
+246,,World Cup,more,Argentina,,1,3,A
+247,,World Cup,more,Northern Ireland,,1,0,H
+248,,World Cup,more,West Germany,,2,2,D
+249,,World Cup,more,Argentina,,3,1,H
+250,,World Cup,more,Czechoslovakia,,6,1,H
+251,,World Cup,more,West Germany,,2,2,D
+252,,World Cup,more,Northern Ireland,,2,1,H
+253,,World Cup,more,France,,7,3,H
+254,,World Cup,more,Yugoslavia,,1,1,D
+255,,World Cup,more,Yugoslavia,,3,2,H
+256,,World Cup,more,Paraguay,,3,2,H
+257,,World Cup,more,Paraguay,,3,3,D
+258,,World Cup,more,France,,2,1,H
+259,,World Cup,more,Sweden,,3,0,H
+260,,World Cup,more,Hungary,,1,1,D
+261,,World Cup,more,Mexico,,1,1,D
+262,,World Cup,more,Sweden,,2,1,H
+263,,World Cup,more,Sweden,,0,0,D
+264,,World Cup,more,Hungary,,4,0,H
+265,,World Cup,more,Wales,,2,1,H
+266,,World Cup,more,Soviet Union,,2,2,D
+267,,World Cup,more,Brazil,,3,0,H
+268,,World Cup,more,Soviet Union,,2,0,H
+269,,World Cup,more,Brazil,,0,0,D
+270,,World Cup,more,Brazil,,2,0,H
+271,,World Cup,more,England,,2,2,D
+272,,World Cup,more,Soviet Union,,1,0,H
+273,,World Cup,more,West Germany,,1,0,H
+274,,World Cup,more,Sweden,,2,0,H
+275,,World Cup,more,Brazil,,1,0,H
+276,,World Cup,more,France,,4,0,H
+277,,World Cup,more,Brazil,,5,2,H
+278,,World Cup,more,Sweden,,3,1,H
+279,,World Cup,more,France,,6,3,H
+280,,World Cup,more,Brazil,,5,2,H
+281,,World Cup,more,Uruguay,,2,1,H
+282,,World Cup,more,Soviet Union,,2,0,H
+283,,World Cup,more,Yugoslavia,,3,1,H
+284,,World Cup,more,Soviet Union,,4,4,D
+285,,World Cup,more,Soviet Union,,2,1,H
+286,,World Cup,more,Yugoslavia,,5,0,H
+287,,World Cup,more,Chile,,3,1,H
+288,,World Cup,more,West Germany,,0,0,D
+289,,World Cup,more,Chile,,2,0,H
+290,,World Cup,more,West Germany,,2,1,H
+291,,World Cup,more,West Germany,,2,0,H
+292,,World Cup,more,Italy,,3,0,H
+293,,World Cup,more,Brazil,,2,0,H
+294,,World Cup,more,Czechoslovakia,,1,0,H
+295,,World Cup,more,Brazil,,0,0,D
+296,,World Cup,more,Spain,,1,0,H
+297,,World Cup,more,Brazil,,2,1,H
+298,,World Cup,more,Mexico,,3,1,H
+299,,World Cup,more,Argentina,,1,0,H
+300,,World Cup,more,Hungary,,2,1,H
+301,,World Cup,more,England,,3,1,H
+302,,World Cup,more,Hungary,,6,1,H
+303,,World Cup,more,Hungary,,0,0,D
+304,,World Cup,more,England,,0,0,D
+305,,World Cup,more,Chile,,2,1,H
+306,,World Cup,more,Czechoslovakia,,1,0,H
+307,,World Cup,more,Yugoslavia,,1,0,H
+308,,World Cup,more,Brazil,,3,1,H
+309,,World Cup,more,Czechoslovakia,,3,1,H
+310,,World Cup,more,Brazil,,4,2,H
+311,,World Cup,more,Chile,,1,0,H
+312,,World Cup,more,Brazil,,3,1,H
+313,,World Cup,more,England,,0,0,D
+314,,World Cup,more,France,,1,1,D
+315,,World Cup,more,Uruguay,,2,1,H
+316,,World Cup,more,England,,2,0,H
+317,,World Cup,more,Uruguay,,0,0,D
+318,,World Cup,more,England,,2,0,H
+319,,World Cup,more,West Germany,,5,0,H
+320,,World Cup,more,Argentina,,2,1,H
+321,,World Cup,more,Spain,,2,1,H
+322,,World Cup,more,West Germany,,0,0,D
+323,,World Cup,more,Argentina,,2,0,H
+324,,World Cup,more,West Germany,,2,1,H
+325,,World Cup,more,Brazil,,2,0,H
+326,,World Cup,more,Portugal,,3,1,H
+327,,World Cup,more,Hungary,,3,1,H
+328,,World Cup,more,Portugal,,3,0,H
+329,,World Cup,more,Portugal,,3,1,H
+330,,World Cup,more,Hungary,,3,1,H
+331,,World Cup,more,Soviet Union,,3,0,H
+332,,World Cup,more,Italy,,2,0,H
+333,,World Cup,more,North Korea,,1,1,D
+334,,World Cup,more,Soviet Union,,1,0,H
+335,,World Cup,more,North Korea,,1,0,H
+336,,World Cup,more,Soviet Union,,2,1,H
+337,,World Cup,more,Soviet Union,,2,1,H
+338,,World Cup,more,Portugal,,5,3,H
+339,,World Cup,more,West Germany,,4,0,H
+340,,World Cup,more,England,,1,0,H
+341,,World Cup,more,West Germany,,2,1,H
+342,,World Cup,more,England,,2,1,H
+343,,World Cup,more,Portugal,,2,1,H
+344,,World Cup,more,England,,4,2,H
+345,,World Cup,more,Mexico,,0,0,D
+346,,World Cup,more,Belgium,,3,0,H
+347,,World Cup,more,Soviet Union,,4,1,H
+348,,World Cup,more,Mexico,,4,0,H
+349,,World Cup,more,Soviet Union,,2,0,H
+350,,World Cup,more,Mexico,,1,0,H
+351,,World Cup,more,Uruguay,,2,0,H
+352,,World Cup,more,Italy,,1,0,H
+353,,World Cup,more,Uruguay,,0,0,D
+354,,World Cup,more,Sweden,,1,1,D
+355,,World Cup,more,Sweden,,1,0,H
+356,,World Cup,more,Italy,,0,0,D
+357,,World Cup,more,England,,1,0,H
+358,,World Cup,more,Brazil,,4,1,H
+359,,World Cup,more,Romania,,2,1,H
+360,,World Cup,more,Brazil,,1,0,H
+361,,World Cup,more,Brazil,,3,2,H
+362,,World Cup,more,England,,1,0,H
+363,,World Cup,more,Peru,,3,2,H
+364,,World Cup,more,West Germany,,2,1,H
+365,,World Cup,more,Peru,,3,0,H
+366,,World Cup,more,West Germany,,5,2,H
+367,,World Cup,more,West Germany,,3,1,H
+368,,World Cup,more,Bulgaria,,1,1,D
+369,,World Cup,more,Uruguay,,1,0,H
+370,,World Cup,more,Brazil,,4,2,H
+371,,World Cup,more,West Germany,,3,2,H
+372,,World Cup,more,Italy,,4,1,H
+373,,World Cup,more,Brazil,,3,1,H
+374,,World Cup,more,Italy,,4,3,H
+375,,World Cup,more,West Germany,,1,0,H
+376,,World Cup,more,Brazil,,4,1,H
+377,,World Cup,more,West Germany,,1,0,H
+378,,World Cup,more,East Germany,,2,0,H
+379,,World Cup,more,Australia,,0,3,A
+380,,World Cup,more,Chile,,1,1,D
+381,,World Cup,more,Australia,,0,0,D
+382,,World Cup,more,East Germany,,1,0,H
+383,,World Cup,more,Brazil,,0,0,D
+384,,World Cup,more,Zaire,,0,2,A
+385,,World Cup,more,Scotland,,0,0,D
+386,,World Cup,more,Yugoslavia,,9,0,H
+387,,World Cup,more,Scotland,,1,1,D
+388,,World Cup,more,Zaire,,0,3,A
+389,,World Cup,more,Sweden,,0,0,D
+390,,World Cup,more,Uruguay,,0,2,A
+391,,World Cup,more,Netherlands,,0,0,D
+392,,World Cup,more,Bulgaria,,1,1,D
+393,,World Cup,more,Bulgaria,,1,4,A
+394,,World Cup,more,Sweden,,3,0,H
+395,,World Cup,more,Italy,,3,1,H
+396,,World Cup,more,Poland,,3,2,H
+397,,World Cup,more,Argentina,,1,1,D
+398,,World Cup,more,Haiti,,0,7,A
+399,,World Cup,more,Poland,,2,1,H
+400,,World Cup,more,Argentina,,4,1,H
+401,,World Cup,more,Brazil,,1,0,H
+402,,World Cup,more,Netherlands,,4,0,H
+403,,World Cup,more,East Germany,,0,2,A
+404,,World Cup,more,Argentina,,1,2,A
+405,,World Cup,more,Argentina,,1,1,D
+406,,World Cup,more,Netherlands,,2,0,H
+407,,World Cup,more,Yugoslavia,,0,2,A
+408,,World Cup,more,Sweden,,0,1,A
+409,,World Cup,more,Poland,,2,1,H
+410,,World Cup,more,West Germany,,4,2,H
+411,,World Cup,more,Poland,,0,1,A
+412,,World Cup,more,Sweden,,2,1,H
+413,,World Cup,more,Brazil,,0,1,A
+414,,World Cup,more,Netherlands,,1,2,A
+415,,World Cup,more,Italy,,2,1,H
+416,,World Cup,more,Argentina,,2,1,H
+417,,World Cup,more,Italy,,3,1,H
+418,,World Cup,more,Argentina,,2,1,H
+419,,World Cup,more,France,,3,1,H
+420,,World Cup,more,Italy,,1,0,H
+421,,World Cup,more,West Germany,,0,0,D
+422,,World Cup,more,Tunisia,,3,1,H
+423,,World Cup,more,Poland,,1,0,H
+424,,World Cup,more,West Germany,,6,0,H
+425,,World Cup,more,West Germany,,0,0,D
+426,,World Cup,more,Poland,,3,1,H
+427,,World Cup,more,Sweden,,1,1,D
+428,,World Cup,more,Austria,,2,1,H
+429,,World Cup,more,Brazil,,0,0,D
+430,,World Cup,more,Austria,,1,0,H
+431,,World Cup,more,Brazil,,1,0,H
+432,,World Cup,more,Spain,,1,0,H
+433,,World Cup,more,Netherlands,,3,0,H
+434,,World Cup,more,Peru,,3,1,H
+435,,World Cup,more,Scotland,,1,1,D
+436,,World Cup,more,Netherlands,,0,0,D
+437,,World Cup,more,Scotland,,3,2,H
+438,,World Cup,more,Peru,,4,1,H
+439,,World Cup,more,Netherlands,,5,1,H
+440,,World Cup,more,West Germany,,0,0,D
+441,,World Cup,more,West Germany,,2,2,D
+442,,World Cup,more,Italy,,1,0,H
+443,,World Cup,more,Netherlands,,2,1,H
+444,,World Cup,more,Austria,,3,2,H
+445,,World Cup,more,Brazil,,3,0,H
+446,,World Cup,more,Argentina,,2,0,H
+447,,World Cup,more,Poland,,1,0,H
+448,,World Cup,more,Argentina,,0,0,D
+449,,World Cup,more,Brazil,,3,1,H
+450,,World Cup,more,Argentina,,6,0,H
+451,,World Cup,more,Brazil,,2,1,H
+452,,World Cup,more,Argentina,,3,1,H
+453,,World Cup,more,Italy,,0,0,D
+454,,World Cup,more,Peru,,0,0,D
+455,,World Cup,more,Italy,,1,1,D
+456,,World Cup,more,Poland,,0,0,D
+457,,World Cup,more,Poland,,5,1,H
+458,,World Cup,more,Italy,,1,1,D
+459,,World Cup,more,West Germany,,1,2,A
+460,,World Cup,more,Chile,,0,1,A
+461,,World Cup,more,West Germany,,4,1,H
+462,,World Cup,more,Algeria,,0,2,A
+463,,World Cup,more,Algeria,,3,2,H
+464,,World Cup,more,West Germany,,1,0,H
+465,,World Cup,more,Argentina,,0,1,A
+466,,World Cup,more,Hungary,,10,1,H
+467,,World Cup,more,Argentina,,4,1,H
+468,,World Cup,more,Belgium,,1,0,H
+469,,World Cup,more,Belgium,,1,1,D
+470,,World Cup,more,Argentina,,2,0,H
+471,,World Cup,more,England,,3,1,H
+472,,World Cup,more,Czechoslovakia,,1,1,D
+473,,World Cup,more,England,,2,0,H
+474,,World Cup,more,France,,4,1,H
+475,,World Cup,more,France,,1,1,D
+476,,World Cup,more,England,,1,0,H
+477,,World Cup,more,Spain,,1,1,D
+478,,World Cup,more,Yugoslavia,,0,0,D
+479,,World Cup,more,Spain,,2,1,H
+480,,World Cup,more,Honduras,,1,1,D
+481,,World Cup,more,Honduras,,0,1,A
+482,,World Cup,more,Northern Ireland,,1,0,H
+483,,World Cup,more,Brazil,,2,1,H
+484,,World Cup,more,Scotland,,5,2,H
+485,,World Cup,more,Brazil,,4,1,H
+486,,World Cup,more,Soviet Union,,3,0,H
+487,,World Cup,more,Soviet Union,,2,2,D
+488,,World Cup,more,Brazil,,4,0,H
+489,,World Cup,more,Poland,,3,0,H
+490,,World Cup,more,Belgium,,0,1,A
+491,,World Cup,more,Poland,,0,0,D
+492,,World Cup,more,West Germany,,0,0,D
+493,,World Cup,more,West Germany,,2,1,H
+494,,World Cup,more,Spain,,0,0,D
+495,,World Cup,more,Italy,,2,1,H
+496,,World Cup,more,Argentina,,1,3,A
+497,,World Cup,more,Italy,,3,2,H
+498,,World Cup,more,Austria,,0,1,A
+499,,World Cup,more,Austria,,2,2,D
+500,,World Cup,more,France,,4,1,H
+501,,World Cup,more,Poland,,0,2,A
+502,,World Cup,more,West Germany,,3,3,H
+503,,World Cup,more,Poland,,3,2,H
+504,,World Cup,more,Italy,,3,1,H
+505,,World Cup,more,Bulgaria,,1,1,D
+506,,World Cup,more,Argentina,,3,1,H
+507,,World Cup,more,Italy,,1,1,D
+508,,World Cup,more,South Korea,,1,1,D
+509,,World Cup,more,Argentina,,2,0,H
+510,,World Cup,more,South Korea,,2,3,A
+511,,World Cup,more,Belgium,,1,2,A
+512,,World Cup,more,Paraguay,,1,0,H
+513,,World Cup,more,Mexico,,1,1,D
+514,,World Cup,more,Iraq,,1,2,A
+515,,World Cup,more,Iraq,,0,1,A
+516,,World Cup,more,Paraguay,,2,2,D
+517,,World Cup,more,Canada,,0,1,A
+518,,World Cup,more,Soviet Union,,6,0,H
+519,,World Cup,more,France,,1,1,D
+520,,World Cup,more,Hungary,,2,0,H
+521,,World Cup,more,Hungary,,0,3,A
+522,,World Cup,more,Soviet Union,,2,0,H
+523,,World Cup,more,Spain,,0,1,A
+524,,World Cup,more,Algeria,,1,1,D
+525,,World Cup,more,Brazil,,1,0,H
+526,,World Cup,more,Northern Ireland,,1,2,A
+527,,World Cup,more,Algeria,,0,3,A
+528,,World Cup,more,Northern Ireland,,0,3,A
+529,,World Cup,more,Uruguay,,1,1,D
+530,,World Cup,more,Scotland,,0,1,A
+531,,World Cup,more,West Germany,,2,1,H
+532,,World Cup,more,Denmark,,6,1,H
+533,,World Cup,more,Denmark,,2,0,H
+534,,World Cup,more,Scotland,,0,0,D
+535,,World Cup,more,Morocco,,0,0,D
+536,,World Cup,more,Portugal,,1,0,H
+537,,World Cup,more,England,,0,0,D
+538,,World Cup,more,Poland,,1,0,H
+539,,World Cup,more,Portugal,,1,3,A
+540,,World Cup,more,England,,3,0,H
+541,,World Cup,more,Mexico,,2,0,H
+542,,World Cup,more,Soviet Union,,3,4,A
+543,,World Cup,more,Brazil,,4,0,H
+544,,World Cup,more,Argentina,,1,0,H
+545,,World Cup,more,Italy,,0,2,A
+546,,World Cup,more,Morocco,,0,1,A
+547,,World Cup,more,England,,3,0,H
+548,,World Cup,more,Denmark,,1,5,A
+549,,World Cup,more,Brazil,,1,1,A
+550,,World Cup,more,West Germany,,0,0,H
+551,,World Cup,more,Argentina,,2,1,H
+552,,World Cup,more,Spain,,1,1,A
+553,,World Cup,more,France,,0,2,A
+554,,World Cup,more,Argentina,,2,0,H
+555,,World Cup,more,France,,4,2,H
+556,,World Cup,more,Argentina,,3,2,H
+557,,World Cup,more,Italy,,1,0,H
+558,,World Cup,more,USA,,1,5,A
+559,,World Cup,more,Italy,,1,0,H
+560,,World Cup,more,Austria,,0,1,A
+561,,World Cup,more,Austria,,2,1,H
+562,,World Cup,more,Italy,,2,0,H
+563,,World Cup,more,Argentina,,0,1,A
+564,,World Cup,more,Soviet Union,,0,2,A
+565,,World Cup,more,Argentina,,2,0,H
+566,,World Cup,more,Cameroon,,2,1,H
+567,,World Cup,more,Cameroon,,0,4,A
+568,,World Cup,more,Argentina,,1,1,D
+569,,World Cup,more,Brazil,,2,1,H
+570,,World Cup,more,Costa Rica,,1,0,H
+571,,World Cup,more,Brazil,,1,0,H
+572,,World Cup,more,Sweden,,1,2,A
+573,,World Cup,more,Sweden,,1,2,A
+574,,World Cup,more,Brazil,,1,0,H
+575,,World Cup,more,United Arab Emirates,,0,2,A
+576,,World Cup,more,West Germany,,4,1,H
+577,,World Cup,more,Yugoslavia,,1,0,H
+578,,World Cup,more,West Germany,,5,1,H
+579,,World Cup,more,West Germany,,1,1,D
+580,,World Cup,more,Yugoslavia,,4,1,H
+581,,World Cup,more,Belgium,,2,0,H
+582,,World Cup,more,Uruguay,,0,0,D
+583,,World Cup,more,Belgium,,3,1,H
+584,,World Cup,more,South Korea,,1,3,A
+585,,World Cup,more,Belgium,,1,2,A
+586,,World Cup,more,South Korea,,0,1,A
+587,,World Cup,more,England,,1,1,D
+588,,World Cup,more,Netherlands,,1,1,D
+589,,World Cup,more,England,,0,0,D
+590,,World Cup,more,Ireland,,0,0,D
+591,,World Cup,more,Ireland,,1,1,D
+592,,World Cup,more,England,,1,0,H
+593,,World Cup,more,Cameroon,,2,1,H
+594,,World Cup,more,Czechoslovakia,,4,1,H
+595,,World Cup,more,Brazil,,0,1,A
+596,,World Cup,more,West Germany,,2,1,H
+597,,World Cup,more,Ireland,,0,0,H
+598,,World Cup,more,Italy,,2,0,H
+599,,World Cup,more,Spain,,1,2,A
+600,,World Cup,more,England,,1,0,H
+601,,World Cup,more,Yugoslavia,,0,0,A
+602,,World Cup,more,Italy,,1,0,H
+603,,World Cup,more,West Germany,,1,0,H
+604,,World Cup,more,England,,3,2,H
+605,,World Cup,more,Italy,,1,1,A
+606,,World Cup,more,West Germany,,1,1,H
+607,,World Cup,more,Italy,,2,1,H
+608,,World Cup,more,West Germany,,1,0,H
+609,,World Cup,more,USA,,1,1,D
+610,,World Cup,more,Colombia,,1,3,A
+611,,World Cup,more,Romania,,1,4,A
+612,,World Cup,more,USA,,2,1,H
+613,,World Cup,more,USA,,0,1,A
+614,,World Cup,more,Switzerland,,0,2,A
+615,,World Cup,more,Cameroon,,2,2,D
+616,,World Cup,more,Brazil,,2,0,H
+617,,World Cup,more,Brazil,,3,0,H
+618,,World Cup,more,Sweden,,3,1,H
+619,,World Cup,more,Brazil,,1,1,D
+620,,World Cup,more,Russia,,6,1,H
+621,,World Cup,more,Germany,,1,0,H
+622,,World Cup,more,Spain,,2,2,D
+623,,World Cup,more,Germany,,1,1,D
+624,,World Cup,more,South Korea,,0,0,D
+625,,World Cup,more,Germany,,3,2,H
+626,,World Cup,more,Bolivia,,1,3,A
+627,,World Cup,more,Argentina,,4,0,H
+628,,World Cup,more,Nigeria,,3,0,H
+629,,World Cup,more,Argentina,,2,1,H
+630,,World Cup,more,Bulgaria,,4,0,H
+631,,World Cup,more,Greece,,0,2,A
+632,,World Cup,more,Argentina,,0,2,A
+633,,World Cup,more,Italy,,0,1,A
+634,,World Cup,more,Norway,,1,0,H
+635,,World Cup,more,Italy,,1,0,H
+636,,World Cup,more,Mexico,,2,1,H
+637,,World Cup,more,Italy,,1,1,D
+638,,World Cup,more,Ireland,,0,0,D
+639,,World Cup,more,Belgium,,1,0,H
+640,,World Cup,more,Netherlands,,2,1,H
+641,,World Cup,more,Saudi Arabia,,2,1,H
+642,,World Cup,more,Belgium,,1,0,H
+643,,World Cup,more,Belgium,,0,1,A
+644,,World Cup,more,Morocco,,1,2,A
+645,,World Cup,more,Germany,,3,2,H
+646,,World Cup,more,Spain,,3,0,H
+647,,World Cup,more,Saudi Arabia,,1,3,A
+648,,World Cup,more,Romania,,3,2,H
+649,,World Cup,more,Netherlands,,2,0,H
+650,,World Cup,more,Brazil,,1,0,H
+651,,World Cup,more,Nigeria,,1,2,A
+652,,World Cup,more,Mexico,,1,1,A
+653,,World Cup,more,Italy,,2,1,H
+654,,World Cup,more,Netherlands,,2,3,A
+655,,World Cup,more,Bulgaria,,2,1,H
+656,,World Cup,more,Romania,,2,2,A
+657,,World Cup,more,Bulgaria,,1,2,A
+658,,World Cup,more,Sweden,,0,1,A
+659,,World Cup,more,Sweden,,4,0,H
+660,,World Cup,more,Brazil,,0,0,H
+661,,World Cup,more,Brazil,,2,1,H
+662,,World Cup,more,Morocco,,2,2,D
+663,,World Cup,more,Scotland,,1,1,D
+664,,World Cup,more,Brazil,,3,0,H
+665,,World Cup,more,Brazil,,1,2,A
+666,,World Cup,more,Scotland,,0,3,A
+667,,World Cup,more,Italy,,2,2,D
+668,,World Cup,more,Cameroon,,1,1,D
+669,,World Cup,more,Chile,,1,1,D
+670,,World Cup,more,Italy,,3,0,H
+671,,World Cup,more,Chile,,1,1,D
+672,,World Cup,more,Italy,,2,1,H
+673,,World Cup,more,Saudi Arabia,,0,1,A
+674,,World Cup,more,France,,3,0,H
+675,,World Cup,more,South Africa,,1,1,D
+676,,World Cup,more,France,,4,0,H
+677,,World Cup,more,South Africa,,2,2,D
+678,,World Cup,more,France,,2,1,H
+679,,World Cup,more,Paraguay,,0,0,D
+680,,World Cup,more,Spain,,2,3,A
+681,,World Cup,more,Nigeria,,1,0,H
+682,,World Cup,more,Spain,,0,0,D
+683,,World Cup,more,Nigeria,,1,3,A
+684,,World Cup,more,Spain,,6,1,H
+685,,World Cup,more,South Korea,,1,3,A
+686,,World Cup,more,Netherlands,,0,0,D
+687,,World Cup,more,Belgium,,2,2,D
+688,,World Cup,more,Netherlands,,5,0,H
+689,,World Cup,more,Belgium,,1,1,D
+690,,World Cup,more,Netherlands,,2,2,D
+691,,World Cup,more,Yugoslavia,,1,0,H
+692,,World Cup,more,Germany,,2,0,H
+693,,World Cup,more,Germany,,2,2,D
+694,,World Cup,more,USA,,1,2,A
+695,,World Cup,more,Germany,,2,0,H
+696,,World Cup,more,USA,,0,1,A
+697,,World Cup,more,England,,2,0,H
+698,,World Cup,more,Romania,,1,0,H
+699,,World Cup,more,Colombia,,1,0,H
+700,,World Cup,more,Romania,,2,1,H
+701,,World Cup,more,Colombia,,0,2,A
+702,,World Cup,more,Romania,,1,1,D
+703,,World Cup,more,Argentina,,1,0,H
+704,,World Cup,more,Jamaica,,1,3,A
+705,,World Cup,more,Japan,,0,1,A
+706,,World Cup,more,Argentina,,5,0,H
+707,,World Cup,more,Argentina,,1,0,H
+708,,World Cup,more,Japan,,1,2,A
+709,,World Cup,more,Italy,,1,0,H
+710,,World Cup,more,Brazil,,4,1,H
+711,,World Cup,more,France,,1,0,H
+712,,World Cup,more,Nigeria,,1,4,A
+713,,World Cup,more,Germany,,2,1,H
+714,,World Cup,more,Netherlands,,2,1,H
+715,,World Cup,more,Romania,,0,1,A
+716,,World Cup,more,Argentina,,2,2,H
+717,,World Cup,more,Italy,,0,0,A
+718,,World Cup,more,Brazil,,3,2,H
+719,,World Cup,more,Netherlands,,2,1,H
+720,,World Cup,more,Germany,,0,3,A
+721,,World Cup,more,Brazil,,1,1,H
+722,,World Cup,more,France,,2,1,H
+723,,World Cup,more,Netherlands,,1,2,A
+724,,World Cup,more,Brazil,,0,3,A
+725,,World Cup,more,France,,0,1,A
+726,,World Cup,more,Uruguay,,1,2,A
+727,,World Cup,more,Denmark,,1,1,D
+728,,World Cup,more,France,,0,0,D
+729,,World Cup,more,Denmark,,2,0,H
+730,,World Cup,more,Senegal,,3,3,D
+731,,World Cup,more,Paraguay,,2,2,D
+732,,World Cup,more,Spain,,3,1,H
+733,,World Cup,more,Spain,,3,1,H
+734,,World Cup,more,South Africa,,1,0,H
+735,,World Cup,more,Slovenia,,1,3,A
+736,,World Cup,more,South Africa,,2,3,A
+737,,World Cup,more,Brazil,,2,1,H
+738,,World Cup,more,China,,0,2,A
+739,,World Cup,more,Brazil,,4,0,H
+740,,World Cup,more,Costa Rica,,1,1,D
+741,,World Cup,more,Costa Rica,,2,5,A
+742,,World Cup,more,Turkey,,3,0,H
+743,,World Cup,more,South Korea,,2,0,H
+744,,World Cup,more,USA,,3,2,H
+745,,World Cup,more,South Korea,,1,1,D
+746,,World Cup,more,Portugal,,4,0,H
+747,,World Cup,more,Poland,,3,1,H
+748,,World Cup,more,Portugal,,0,1,A
+749,,World Cup,more,Ireland,,1,1,D
+750,,World Cup,more,Germany,,8,0,H
+751,,World Cup,more,Germany,,1,1,D
+752,,World Cup,more,Cameroon,,1,0,H
+753,,World Cup,more,Saudi Arabia,,0,3,A
+754,,World Cup,more,Cameroon,,0,2,A
+755,,World Cup,more,Argentina,,1,0,H
+756,,World Cup,more,England,,1,1,D
+757,,World Cup,more,Sweden,,2,1,H
+758,,World Cup,more,Argentina,,0,1,A
+759,,World Cup,more,Sweden,,1,1,D
+760,,World Cup,more,Nigeria,,0,0,D
+761,,World Cup,more,Croatia,,0,1,A
+762,,World Cup,more,Italy,,2,0,H
+763,,World Cup,more,Italy,,1,2,A
+764,,World Cup,more,Mexico,,2,1,H
+765,,World Cup,more,Mexico,,1,1,D
+766,,World Cup,more,Ecuador,,1,0,H
+767,,World Cup,more,Japan,,2,2,D
+768,,World Cup,more,Russia,,2,0,H
+769,,World Cup,more,Japan,,1,0,H
+770,,World Cup,more,Tunisia,,1,1,D
+771,,World Cup,more,Belgium,,3,2,H
+772,,World Cup,more,Tunisia,,0,2,A
+773,,World Cup,more,Germany,,1,0,H
+774,,World Cup,more,Denmark,,0,3,A
+775,,World Cup,more,Sweden,,1,2,A
+776,,World Cup,more,Spain,,1,1,H
+777,,World Cup,more,Mexico,,0,2,A
+778,,World Cup,more,Brazil,,2,0,H
+779,,World Cup,more,Japan,,0,1,A
+780,,World Cup,more,South Korea,,2,1,H
+781,,World Cup,more,England,,1,2,A
+782,,World Cup,more,Germany,,1,0,H
+783,,World Cup,more,Spain,,0,0,A
+784,,World Cup,more,Senegal,,0,1,A
+785,,World Cup,more,Germany,,1,0,H
+786,,World Cup,more,Brazil,,1,0,H
+787,,World Cup,more,South Korea,,2,3,A
+788,,World Cup,more,Germany,,0,2,A
+789,,World Cup,more,Germany,,4,2,H
+790,,World Cup,more,Poland,,0,2,A
+791,,World Cup,more,Germany,,1,0,H
+792,,World Cup,more,Ecuador,,3,0,H
+793,,World Cup,more,Ecuador,,0,3,A
+794,,World Cup,more,Costa Rica,,1,2,A
+795,,World Cup,more,England,,1,0,H
+796,,World Cup,more,Trinidad and Tobago,,0,0,D
+797,,World Cup,more,England,,2,0,H
+798,,World Cup,more,Sweden,,1,0,H
+799,,World Cup,more,Sweden,,2,2,D
+800,,World Cup,more,Paraguay,,2,0,H
+801,,World Cup,more,Argentina,,2,1,H
+802,,World Cup,more,Serbia and Montenegro,,0,1,A
+803,,World Cup,more,Argentina,,6,0,H
+804,,World Cup,more,Netherlands,,2,1,H
+805,,World Cup,more,Côte d'Ivoire,,3,2,H
+806,,World Cup,more,Netherlands,,0,0,D
+807,,World Cup,more,Mexico,,3,1,H
+808,,World Cup,more,Angola,,0,1,A
+809,,World Cup,more,Mexico,,0,0,D
+810,,World Cup,more,Portugal,,2,0,H
+811,,World Cup,more,Iran,,1,1,D
+812,,World Cup,more,Portugal,,2,1,H
+813,,World Cup,more,USA,,0,3,A
+814,,World Cup,more,Italy,,2,0,H
+815,,World Cup,more,Czechia,,0,2,A
+816,,World Cup,more,Italy,,1,1,D
+817,,World Cup,more,Ghana,,2,1,H
+818,,World Cup,more,Czechia,,0,2,A
+819,,World Cup,more,Australia,,3,1,H
+820,,World Cup,more,Brazil,,1,0,H
+821,,World Cup,more,Japan,,0,0,D
+822,,World Cup,more,Brazil,,2,0,H
+823,,World Cup,more,Croatia,,2,2,D
+824,,World Cup,more,Japan,,1,4,A
+825,,World Cup,more,South Korea,,2,1,H
+826,,World Cup,more,France,,0,0,D
+827,,World Cup,more,France,,1,1,D
+828,,World Cup,more,Togo,,0,2,A
+829,,World Cup,more,Togo,,0,2,A
+830,,World Cup,more,Switzerland,,2,0,H
+831,,World Cup,more,Spain,,4,0,H
+832,,World Cup,more,Tunisia,,2,2,D
+833,,World Cup,more,Saudi Arabia,,0,4,A
+834,,World Cup,more,Spain,,3,1,H
+835,,World Cup,more,Ukraine,,1,0,H
+836,,World Cup,more,Saudi Arabia,,0,1,A
+837,,World Cup,more,Germany,,2,0,H
+838,,World Cup,more,Argentina,,2,1,H
+839,,World Cup,more,England,,1,0,H
+840,,World Cup,more,Portugal,,1,0,H
+841,,World Cup,more,Italy,,1,0,H
+842,,World Cup,more,Switzerland,,0,0,A
+843,,World Cup,more,Brazil,,3,0,H
+844,,World Cup,more,Spain,,1,3,A
+845,,World Cup,more,Germany,,1,1,H
+846,,World Cup,more,Italy,,3,0,H
+847,,World Cup,more,England,,0,0,A
+848,,World Cup,more,Brazil,,0,1,A
+849,,World Cup,more,Germany,,0,2,A
+850,,World Cup,more,Portugal,,0,1,A
+851,,World Cup,more,Germany,,3,1,H
+852,,World Cup,more,Italy,,1,1,H
+853,,World Cup,more,South Africa,,1,1,D
+854,,World Cup,more,Uruguay,,0,0,D
+855,,World Cup,more,South Africa,,0,3,A
+856,,World Cup,more,France,,0,2,A
+857,,World Cup,more,Mexico,,0,1,A
+858,,World Cup,more,France,,1,2,A
+859,,World Cup,more,South Korea,,2,0,H
+860,,World Cup,more,Argentina,,1,0,H
+861,,World Cup,more,Argentina,,4,1,H
+862,,World Cup,more,Greece,,2,1,H
+863,,World Cup,more,Nigeria,,2,2,D
+864,,World Cup,more,Greece,,0,2,A
+865,,World Cup,more,England,,1,1,D
+866,,World Cup,more,Algeria,,0,1,A
+867,,World Cup,more,Slovenia,,2,2,D
+868,,World Cup,more,England,,0,0,D
+869,,World Cup,more,USA,,1,0,H
+870,,World Cup,more,Slovenia,,0,1,A
+871,,World Cup,more,Serbia,,0,1,A
+872,,World Cup,more,Germany,,4,0,H
+873,,World Cup,more,Germany,,0,1,A
+874,,World Cup,more,Ghana,,1,1,D
+875,,World Cup,more,Australia,,2,1,H
+876,,World Cup,more,Ghana,,0,1,A
+877,,World Cup,more,Netherlands,,2,0,H
+878,,World Cup,more,Japan,,1,0,H
+879,,World Cup,more,Netherlands,,1,0,H
+880,,World Cup,more,Cameroon,,1,2,A
+881,,World Cup,more,Cameroon,,1,2,A
+882,,World Cup,more,Denmark,,1,3,A
+883,,World Cup,more,Italy,,1,1,D
+884,,World Cup,more,New Zealand,,1,1,D
+885,,World Cup,more,Slovakia,,0,2,A
+886,,World Cup,more,Italy,,1,1,D
+887,,World Cup,more,Paraguay,,0,0,D
+888,,World Cup,more,Slovakia,,3,2,H
+889,,World Cup,more,Côte d'Ivoire,,0,0,D
+890,,World Cup,more,Brazil,,2,1,H
+891,,World Cup,more,Brazil,,3,1,H
+892,,World Cup,more,Portugal,,7,0,H
+893,,World Cup,more,North Korea,,0,3,A
+894,,World Cup,more,Portugal,,0,0,D
+895,,World Cup,more,Honduras,,0,1,A
+896,,World Cup,more,Spain,,0,1,A
+897,,World Cup,more,Chile,,1,0,H
+898,,World Cup,more,Spain,,2,0,H
+899,,World Cup,more,Chile,,1,2,A
+900,,World Cup,more,Switzerland,,0,0,D
+901,,World Cup,more,Uruguay,,2,1,H
+902,,World Cup,more,USA,,1,2,A
+903,,World Cup,more,Germany,,4,1,H
+904,,World Cup,more,Argentina,,3,1,H
+905,,World Cup,more,Netherlands,,2,1,H
+906,,World Cup,more,Brazil,,3,0,H
+907,,World Cup,more,Paraguay,,0,0,H
+908,,World Cup,more,Spain,,1,0,H
+909,,World Cup,more,Netherlands,,2,1,H
+910,,World Cup,more,Uruguay,,1,1,H
+911,,World Cup,more,Argentina,,0,4,A
+912,,World Cup,more,Paraguay,,0,1,A
+913,,World Cup,more,Uruguay,,2,3,A
+914,,World Cup,more,Germany,,0,1,A
+915,,World Cup,more,Uruguay,,2,3,A
+916,,World Cup,more,Netherlands,,0,1,A
+917,,World Cup,more,Brazil,,3,1,H
+918,,World Cup,more,Mexico,,1,0,H
+919,,World Cup,more,Brazil,,0,0,D
+920,,World Cup,more,Cameroon,,0,4,A
+921,,World Cup,more,Croatia,,1,3,A
+922,,World Cup,more,Cameroon,,1,4,A
+923,,World Cup,more,Spain,,1,5,A
+924,,World Cup,more,Chile,,3,1,H
+925,,World Cup,more,Australia,,2,3,A
+926,,World Cup,more,Spain,,0,2,A
+927,,World Cup,more,Netherlands,,2,0,H
+928,,World Cup,more,Australia,,0,3,A
+929,,World Cup,more,Colombia,,3,0,H
+930,,World Cup,more,Côte d'Ivoire,,2,1,H
+931,,World Cup,more,Colombia,,2,1,H
+932,,World Cup,more,Japan,,0,0,D
+933,,World Cup,more,Japan,,1,4,A
+934,,World Cup,more,Greece,,2,1,H
+935,,World Cup,more,Uruguay,,1,3,A
+936,,World Cup,more,England,,1,2,A
+937,,World Cup,more,Uruguay,,2,1,H
+938,,World Cup,more,Italy,,0,1,A
+939,,World Cup,more,Costa Rica,,0,0,D
+940,,World Cup,more,Italy,,0,1,A
+941,,World Cup,more,Switzerland,,2,1,H
+942,,World Cup,more,France,,3,0,H
+943,,World Cup,more,Switzerland,,2,5,A
+944,,World Cup,more,Honduras,,1,2,A
+945,,World Cup,more,Ecuador,,0,0,D
+946,,World Cup,more,Honduras,,0,3,A
+947,,World Cup,more,Argentina,,2,1,H
+948,,World Cup,more,Iran,,0,0,D
+949,,World Cup,more,Argentina,,1,0,H
+950,,World Cup,more,Nigeria,,1,0,H
+951,,World Cup,more,Nigeria,,2,3,A
+952,,World Cup,more,Bosnia-Herzegovina,,3,1,H
+953,,World Cup,more,Germany,,4,0,H
+954,,World Cup,more,Ghana,,1,2,A
+955,,World Cup,more,Germany,,2,2,D
+956,,World Cup,more,USA,,2,2,D
+957,,World Cup,more,USA,,0,1,A
+958,,World Cup,more,Portugal,,2,1,H
+959,,World Cup,more,Belgium,,2,1,H
+960,,World Cup,more,Russia,,1,1,D
+961,,World Cup,more,Belgium,,1,0,H
+962,,World Cup,more,South Korea,,2,4,A
+963,,World Cup,more,Algeria,,1,1,D
+964,,World Cup,more,South Korea,,0,1,A
+965,,World Cup,more,Brazil,,1,1,H
+966,,World Cup,more,Colombia,,2,0,H
+967,,World Cup,more,Netherlands,,2,1,H
+968,,World Cup,more,Costa Rica,,1,1,H
+969,,World Cup,more,France,,2,0,H
+970,,World Cup,more,Germany,,2,1,H
+971,,World Cup,more,Argentina,,1,0,H
+972,,World Cup,more,Belgium,,2,1,H
+973,,World Cup,more,France,,0,1,A
+974,,World Cup,more,Brazil,,2,1,H
+975,,World Cup,more,Argentina,,1,0,H
+976,,World Cup,more,Netherlands,,0,0,H
+977,,World Cup,more,Brazil,,1,7,A
+978,,World Cup,more,Netherlands,,0,0,A
+979,,World Cup,more,Brazil,,0,3,A
+980,,World Cup,more,Germany,,1,0,H
+981,,World Cup,more,Russia,,5,0,H
+982,,World Cup,more,Egypt,,0,1,A
+983,,World Cup,more,Russia,,3,1,H
+984,,World Cup,more,Uruguay,,1,0,H
+985,,World Cup,more,Saudi Arabia,,2,1,H
+986,,World Cup,more,Uruguay,,3,0,H
+987,,World Cup,more,Morocco,,0,1,A
+988,,World Cup,more,Portugal,,3,3,D
+989,,World Cup,more,Portugal,,1,0,H
+990,,World Cup,more,Iran,,0,1,A
+991,,World Cup,more,Iran,,1,1,D
+992,,World Cup,more,Spain,,2,2,D
+993,,World Cup,more,France,,2,1,H
+994,,World Cup,more,Peru,,0,1,A
+995,,World Cup,more,Denmark,,1,1,D
+996,,World Cup,more,France,,1,0,H
+997,,World Cup,more,Denmark,,0,0,D
+998,,World Cup,more,Australia,,0,2,A
+999,,World Cup,more,Argentina,,1,1,D
+1000,,World Cup,more,Croatia,,2,0,H
+1001,,World Cup,more,Argentina,,0,3,A
+1002,,World Cup,more,Nigeria,,2,0,H
+1003,,World Cup,more,Nigeria,,1,2,A
+1004,,World Cup,more,Iceland,,1,2,A
+1005,,World Cup,more,Costa Rica,,0,1,A
+1006,,World Cup,more,Brazil,,1,1,D
+1007,,World Cup,more,Brazil,,2,0,H
+1008,,World Cup,more,Serbia,,1,2,A
+1009,,World Cup,more,Switzerland,,2,2,D
+1010,,World Cup,more,Serbia,,0,2,A
+1011,,World Cup,more,Germany,,0,1,A
+1012,,World Cup,more,Sweden,,1,0,H
+1013,,World Cup,more,South Korea,,1,2,A
+1014,,World Cup,more,Germany,,2,1,H
+1015,,World Cup,more,Mexico,,0,3,A
+1016,,World Cup,more,South Korea,,2,0,H
+1017,,World Cup,more,Belgium,,3,0,H
+1018,,World Cup,more,Tunisia,,1,2,A
+1019,,World Cup,more,Belgium,,5,2,H
+1020,,World Cup,more,England,,6,1,H
+1021,,World Cup,more,England,,0,1,A
+1022,,World Cup,more,Panama,,1,2,A
+1023,,World Cup,more,Colombia,,1,2,A
+1024,,World Cup,more,Poland,,1,2,A
+1025,,World Cup,more,Japan,,2,2,D
+1026,,World Cup,more,Poland,,0,3,A
+1027,,World Cup,more,Japan,,0,1,A
+1028,,World Cup,more,Senegal,,0,1,A
+1029,,World Cup,more,France,,4,3,H
+1030,,World Cup,more,Uruguay,,2,1,H
+1031,,World Cup,more,Spain,,1,1,A
+1032,,World Cup,more,Croatia,,1,1,H
+1033,,World Cup,more,Brazil,,2,0,H
+1034,,World Cup,more,Belgium,,3,2,H
+1035,,World Cup,more,Sweden,,1,0,H
+1036,,World Cup,more,Colombia,,1,1,A
+1037,,World Cup,more,Uruguay,,0,2,A
+1038,,World Cup,more,Brazil,,1,2,A
+1039,,World Cup,more,Sweden,,0,2,A
+1040,,World Cup,more,Russia,,2,2,A
+1041,,World Cup,more,France,,1,0,H
+1042,,World Cup,more,Croatia,,2,1,H
+1043,,World Cup,more,Belgium,,2,0,H
+1044,,World Cup,more,France,,4,2,H
+1045,,World Cup,more,Qatar,,0,2,A
+1046,,World Cup,more,Senegal,,0,2,A
+1047,,World Cup,more,Qatar,,1,3,A
+1048,,World Cup,more,Netherlands,,1,1,D
+1049,,World Cup,more,Netherlands,,2,0,H
+1050,,World Cup,more,Ecuador,,1,2,A
+1051,,World Cup,more,England,,6,2,H
+1052,,World Cup,more,USA,,1,1,D
+1053,,World Cup,more,Wales,,0,2,A
+1054,,World Cup,more,England,,0,0,D
+1055,,World Cup,more,Wales,,0,3,A
+1056,,World Cup,more,Iran,,0,1,A
+1057,,World Cup,more,Argentina,,1,2,A
+1058,,World Cup,more,Mexico,,0,0,D
+1059,,World Cup,more,Poland,,2,0,H
+1060,,World Cup,more,Argentina,,2,0,H
+1061,,World Cup,more,Poland,,0,2,A
+1062,,World Cup,more,Saudi Arabia,,1,2,A
+1063,,World Cup,more,Denmark,,0,0,D
+1064,,World Cup,more,France,,4,1,H
+1065,,World Cup,more,Tunisia,,0,1,A
+1066,,World Cup,more,France,,2,1,H
+1067,,World Cup,more,Australia,,1,0,H
+1068,,World Cup,more,Tunisia,,1,0,H
+1069,,World Cup,more,Germany,,1,2,A
+1070,,World Cup,more,Spain,,7,0,H
+1071,,World Cup,more,Japan,,0,1,A
+1072,,World Cup,more,Spain,,1,1,D
+1073,,World Cup,more,Japan,,2,1,H
+1074,,World Cup,more,Costa Rica,,2,4,A
+1075,,World Cup,more,Morocco,,0,0,D
+1076,,World Cup,more,Belgium,,1,0,H
+1077,,World Cup,more,Belgium,,0,2,A
+1078,,World Cup,more,Croatia,,4,1,H
+1079,,World Cup,more,Croatia,,0,0,D
+1080,,World Cup,more,Canada,,1,2,A
+1081,,World Cup,more,Switzerland,,1,0,H
+1082,,World Cup,more,Brazil,,2,0,H
+1083,,World Cup,more,Cameroon,,3,3,D
+1084,,World Cup,more,Brazil,,1,0,H
+1085,,World Cup,more,Serbia,,2,3,A
+1086,,World Cup,more,Cameroon,,1,0,H
+1087,,World Cup,more,Uruguay,,0,0,D
+1088,,World Cup,more,Portugal,,3,2,H
+1089,,World Cup,more,South Korea,,2,3,A
+1090,,World Cup,more,Portugal,,2,0,H
+1091,,World Cup,more,Ghana,,0,2,A
+1092,,World Cup,more,South Korea,,2,1,H
+1093,,World Cup,more,Netherlands,,3,1,H
+1094,,World Cup,more,Argentina,,2,1,H
+1095,,World Cup,more,France,,3,1,H
+1096,,World Cup,more,England,,3,0,H
+1097,,World Cup,more,Japan,,1,1,A
+1098,,World Cup,more,Brazil,,4,1,H
+1099,,World Cup,more,Morocco,,0,0,H
+1100,,World Cup,more,Portugal,,6,1,H
+1101,,World Cup,more,Croatia,,1,1,H
+1102,,World Cup,more,Netherlands,,2,2,A
+1103,,World Cup,more,Morocco,,1,0,H
+1104,,World Cup,more,England,,1,2,A
+1105,,World Cup,more,Argentina,,3,0,H
+1106,,World Cup,more,France,,2,0,H
+1107,,World Cup,more,Croatia,,2,1,H
+1108,,World Cup,more,Argentina,,3,3,H
